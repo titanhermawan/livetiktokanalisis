@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok Live Coach</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="control-panel">
+      <div class="panel-head">
+        <div>
+          <h1>TikTok Live Coach</h1>
+          <p class="subtitle">Overlay monitor untuk host live.</p>
+        </div>
+      </div>
+
+      <label for="username-input">Username TikTok</label>
+      <input type="text" id="username-input" placeholder="contoh: qutbycollection" />
+
+      <div class="button-row">
+        <button id="connect-btn">Connect</button>
+        <button id="disconnect-btn" class="secondary" disabled>Disconnect</button>
+      </div>
+
+      <div class="button-row single">
+        <button id="clear-btn" class="ghost">Clear Queue</button>
+      </div>
+
+      <p id="status-text">Disconnected</p>
+    </div>
+
+    <div id="tt-live-coach-overlay">
+      <div class="ttlc-header">
+        <div class="ttlc-title">LIVE COACH AKTIF</div>
+        <div class="ttlc-metrics" id="metrics-display">Chat 0 • Gift 0 • Like 0 • Viewers 0</div>
+      </div>
+
+      <div class="ttlc-summary" id="coach-summary">Belum ada komentar yang perlu direspon.</div>
+
+      <div id="feedback-container"></div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
